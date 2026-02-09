@@ -1,12 +1,12 @@
 # 📝 Todo MERN App
 
-A simple **Todo application** built using the **MERN stack** (MongoDB, Express, React, Node.js).  
+A simple **Todo application** built using the **MERN stack** (MongoDB, Express, React with Vite, Node.js).  
 Users can create, update, delete, and manage daily tasks efficiently.
 
 ---
 
 ## 🚀 Tech Stack
-- **Frontend:** React, Axios
+- **Frontend:** React, Axios , Vite
 - **Backend:** Node.js, Express
 - **Database:** MongoDB
 - **Tools:** Nodemon, npm
